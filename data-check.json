@@ -1,0 +1,1261 @@
+{
+  "courses": {
+    "A": [
+      {
+        "id": "a-4-1",
+        "title": "4月①",
+        "month": 4,
+        "characters": [
+          "絵",
+          "記",
+          "言",
+          "行",
+          "思",
+          "春",
+          "書",
+          "図",
+          "声"
+        ],
+        "illustrations": [
+          "illustrations/eb48281f45e6a4d49f.webp",
+          "illustrations/985ea3ae44a4c1cd48.webp",
+          "illustrations/526f4e5aa7028f5dcb.webp",
+          "illustrations/b1d5f692ca63629912.webp"
+        ],
+        "unitIds": [
+          "unit1",
+          "unit2",
+          "unit3",
+          "unit4"
+        ]
+      },
+      {
+        "id": "a-4-2",
+        "title": "4月②",
+        "month": 4,
+        "characters": [
+          "雪",
+          "知",
+          "読",
+          "南",
+          "肉",
+          "聞",
+          "方",
+          "曜",
+          "話"
+        ],
+        "illustrations": [
+          "illustrations/eb48281f45e6a4d49f.webp",
+          "illustrations/985ea3ae44a4c1cd48.webp",
+          "illustrations/b1d5f692ca63629912.webp",
+          "illustrations/9cf0243cf8e525e373.webp"
+        ],
+        "unitIds": [
+          "unit1",
+          "unit2",
+          "unit4",
+          "unit5"
+        ]
+      },
+      {
+        "id": "a-5-1",
+        "title": "5月①",
+        "month": 5,
+        "characters": [
+          "近",
+          "形",
+          "考",
+          "高",
+          "黄",
+          "黒",
+          "色",
+          "新"
+        ],
+        "illustrations": [
+          "illustrations/38be3c252ad996490a.webp",
+          "illustrations/bb1de34eb0206296d4.webp"
+        ],
+        "unitIds": [
+          "unit6",
+          "unit7"
+        ]
+      },
+      {
+        "id": "a-5-2",
+        "title": "5月②",
+        "month": 5,
+        "characters": [
+          "晴",
+          "多",
+          "太",
+          "体",
+          "長",
+          "同",
+          "風",
+          "毛"
+        ],
+        "illustrations": [
+          "illustrations/38be3c252ad996490a.webp",
+          "illustrations/bb1de34eb0206296d4.webp"
+        ],
+        "unitIds": [
+          "unit6",
+          "unit7"
+        ]
+      },
+      {
+        "id": "a-6-1",
+        "title": "6月①",
+        "month": 6,
+        "characters": [
+          "家",
+          "会",
+          "海",
+          "丸",
+          "岩",
+          "汽",
+          "魚",
+          "教",
+          "元",
+          "後"
+        ],
+        "illustrations": [
+          "illustrations/f6c5b9db811d06e430.webp",
+          "illustrations/ab8cf0867a7db799f2.webp",
+          "illustrations/ae8d4ca119b05dc2bd.webp",
+          "illustrations/848680f6af9c88e465.webp"
+        ],
+        "unitIds": [
+          "unit8",
+          "unit9",
+          "unit10",
+          "unit11"
+        ]
+      },
+      {
+        "id": "a-6-2",
+        "title": "6月②",
+        "month": 6,
+        "characters": [
+          "広",
+          "光",
+          "今",
+          "姉",
+          "社",
+          "食",
+          "数",
+          "切",
+          "線"
+        ],
+        "illustrations": [
+          "illustrations/f6c5b9db811d06e430.webp",
+          "illustrations/ab8cf0867a7db799f2.webp",
+          "illustrations/848680f6af9c88e465.webp"
+        ],
+        "unitIds": [
+          "unit8",
+          "unit9",
+          "unit11"
+        ]
+      },
+      {
+        "id": "a-6-3",
+        "title": "6月③",
+        "month": 6,
+        "characters": [
+          "前",
+          "組",
+          "池",
+          "店",
+          "点",
+          "刀",
+          "内",
+          "買",
+          "妹"
+        ],
+        "illustrations": [
+          "illustrations/f6c5b9db811d06e430.webp",
+          "illustrations/ab8cf0867a7db799f2.webp",
+          "illustrations/ae8d4ca119b05dc2bd.webp",
+          "illustrations/848680f6af9c88e465.webp"
+        ],
+        "unitIds": [
+          "unit8",
+          "unit9",
+          "unit10",
+          "unit11"
+        ]
+      },
+      {
+        "id": "a-7-1",
+        "title": "7月①",
+        "month": 7,
+        "characters": [
+          "引",
+          "羽",
+          "雲",
+          "園",
+          "夏",
+          "歌"
+        ],
+        "illustrations": [
+          "illustrations/80e34ac1de99a2ba22.webp",
+          "illustrations/326eb7aab2f95e4f7e.webp",
+          "illustrations/a50583ccfb2a0ee906.webp"
+        ],
+        "unitIds": [
+          "unit12",
+          "unit13",
+          "unit14"
+        ]
+      },
+      {
+        "id": "a-7-2",
+        "title": "7月②",
+        "month": 7,
+        "characters": [
+          "公",
+          "鳥",
+          "通",
+          "頭",
+          "万",
+          "来"
+        ],
+        "illustrations": [
+          "illustrations/a50583ccfb2a0ee906.webp"
+        ],
+        "unitIds": [
+          "unit14"
+        ]
+      },
+      {
+        "id": "a-9-1",
+        "title": "9月①",
+        "month": 9,
+        "characters": [
+          "遠",
+          "回",
+          "外",
+          "楽",
+          "間",
+          "顔",
+          "紙",
+          "昼"
+        ],
+        "illustrations": [
+          "illustrations/ef78c209f09038f0b2.webp",
+          "illustrations/8b0cfd6c3b40b8179d.webp",
+          "illustrations/1d2b00f5a9b9fbd842.webp",
+          "illustrations/cd19d2acb6f3a802c2.webp"
+        ],
+        "unitIds": [
+          "unit15",
+          "unit16",
+          "unit17",
+          "unit18"
+        ]
+      },
+      {
+        "id": "a-9-2",
+        "title": "9月②",
+        "month": 9,
+        "characters": [
+          "朝",
+          "直",
+          "電",
+          "当",
+          "半",
+          "分",
+          "毎",
+          "友"
+        ],
+        "illustrations": [
+          "illustrations/ef78c209f09038f0b2.webp",
+          "illustrations/8b0cfd6c3b40b8179d.webp",
+          "illustrations/1d2b00f5a9b9fbd842.webp"
+        ],
+        "unitIds": [
+          "unit15",
+          "unit16",
+          "unit17"
+        ]
+      },
+      {
+        "id": "a-10-1",
+        "title": "10月①",
+        "month": 10,
+        "characters": [
+          "何",
+          "科",
+          "画",
+          "角",
+          "活",
+          "帰",
+          "京",
+          "兄",
+          "原"
+        ],
+        "illustrations": [
+          "illustrations/de95c28c1bfd328acc.webp",
+          "illustrations/5e45fa01ed8fba66c4.webp",
+          "illustrations/5b002fa7f691b8f68a.webp"
+        ],
+        "unitIds": [
+          "unit19",
+          "unit20",
+          "unit21"
+        ]
+      },
+      {
+        "id": "a-10-2",
+        "title": "10月②",
+        "month": 10,
+        "characters": [
+          "古",
+          "午",
+          "語",
+          "工",
+          "交",
+          "合",
+          "国",
+          "作",
+          "算"
+        ],
+        "illustrations": [
+          "illustrations/de95c28c1bfd328acc.webp",
+          "illustrations/5e45fa01ed8fba66c4.webp",
+          "illustrations/5b002fa7f691b8f68a.webp",
+          "illustrations/199e8371ff5738fe74.webp"
+        ],
+        "unitIds": [
+          "unit19",
+          "unit20",
+          "unit21",
+          "unit23"
+        ]
+      },
+      {
+        "id": "a-10-3",
+        "title": "10月③",
+        "month": 10,
+        "characters": [
+          "止",
+          "寺",
+          "自",
+          "時",
+          "秋",
+          "週",
+          "親",
+          "西"
+        ],
+        "illustrations": [
+          "illustrations/de95c28c1bfd328acc.webp",
+          "illustrations/5e45fa01ed8fba66c4.webp",
+          "illustrations/5b002fa7f691b8f68a.webp",
+          "illustrations/a6cc0a075c2193b2d8.webp"
+        ],
+        "unitIds": [
+          "unit19",
+          "unit20",
+          "unit21",
+          "unit22"
+        ]
+      },
+      {
+        "id": "a-10-4",
+        "title": "10月④",
+        "month": 10,
+        "characters": [
+          "星",
+          "船",
+          "台",
+          "弟",
+          "東",
+          "道",
+          "番",
+          "父"
+        ],
+        "illustrations": [
+          "illustrations/de95c28c1bfd328acc.webp",
+          "illustrations/5b002fa7f691b8f68a.webp"
+        ],
+        "unitIds": [
+          "unit19",
+          "unit21"
+        ]
+      },
+      {
+        "id": "a-10-5",
+        "title": "10月(5)",
+        "month": 10,
+        "characters": [
+          "米",
+          "母",
+          "明",
+          "夜",
+          "野",
+          "用",
+          "里",
+          "理"
+        ],
+        "illustrations": [
+          "illustrations/de95c28c1bfd328acc.webp",
+          "illustrations/5b002fa7f691b8f68a.webp",
+          "illustrations/199e8371ff5738fe74.webp"
+        ],
+        "unitIds": [
+          "unit19",
+          "unit21",
+          "unit23"
+        ]
+      },
+      {
+        "id": "a-11-1",
+        "title": "11月",
+        "month": 11,
+        "characters": [
+          "谷",
+          "細",
+          "首",
+          "少",
+          "心",
+          "鳴"
+        ],
+        "illustrations": [
+          "illustrations/3bb71c7ca044ca7ef3.webp",
+          "illustrations/2197f56d3178fc7495.webp"
+        ],
+        "unitIds": [
+          "unit24",
+          "unit25"
+        ]
+      },
+      {
+        "id": "a-12-1",
+        "title": "12月",
+        "month": 12,
+        "characters": [
+          "冬"
+        ],
+        "illustrations": [
+          "illustrations/b064563bb0fa024431.webp"
+        ],
+        "unitIds": [
+          "unit26"
+        ]
+      },
+      {
+        "id": "a-1-1",
+        "title": "1月",
+        "month": 1,
+        "characters": [
+          "戸",
+          "市",
+          "場",
+          "地",
+          "茶",
+          "答",
+          "麦",
+          "歩"
+        ],
+        "illustrations": [
+          "illustrations/bfd58d3386063ed463.webp",
+          "illustrations/1ad3e7c5259dbbe583.webp"
+        ],
+        "unitIds": [
+          "unit27",
+          "unit28"
+        ]
+      },
+      {
+        "id": "a-2-1",
+        "title": "2月①",
+        "month": 2,
+        "characters": [
+          "弓",
+          "牛",
+          "計",
+          "才",
+          "矢",
+          "室"
+        ],
+        "illustrations": [
+          "illustrations/948a29adec14ae7c1e.webp",
+          "illustrations/a10dd7d270bde73042.webp"
+        ],
+        "unitIds": [
+          "unit29",
+          "unit30"
+        ]
+      },
+      {
+        "id": "a-2-2",
+        "title": "2月②",
+        "month": 2,
+        "characters": [
+          "弱",
+          "走",
+          "馬",
+          "売",
+          "北",
+          "門"
+        ],
+        "illustrations": [
+          "illustrations/948a29adec14ae7c1e.webp",
+          "illustrations/a10dd7d270bde73042.webp"
+        ],
+        "unitIds": [
+          "unit29",
+          "unit30"
+        ]
+      },
+      {
+        "id": "a-3-1",
+        "title": "3月",
+        "month": 3,
+        "characters": [
+          "強"
+        ],
+        "illustrations": [
+          "illustrations/3242f71db77ad3952c.webp"
+        ],
+        "unitIds": [
+          "unit31"
+        ]
+      }
+    ],
+    "B": [
+      {
+        "id": "b-4-1",
+        "title": "4月①",
+        "month": 4,
+        "characters": [
+          "何",
+          "活",
+          "記",
+          "言",
+          "今",
+          "思",
+          "書"
+        ],
+        "illustrations": [
+          "illustrations/454528e635002fc773.webp",
+          "illustrations/f55c8d7aecdc14a48c.webp"
+        ],
+        "unitIds": [
+          "unit1",
+          "unit2"
+        ]
+      },
+      {
+        "id": "b-4-2",
+        "title": "4月②",
+        "month": 4,
+        "characters": [
+          "色",
+          "声",
+          "朝",
+          "通",
+          "読",
+          "友",
+          "曜"
+        ],
+        "illustrations": [
+          "illustrations/454528e635002fc773.webp",
+          "illustrations/f55c8d7aecdc14a48c.webp"
+        ],
+        "unitIds": [
+          "unit1",
+          "unit2"
+        ]
+      },
+      {
+        "id": "b-5-1",
+        "title": "5月①",
+        "month": 5,
+        "characters": [
+          "羽",
+          "園",
+          "画",
+          "回",
+          "会",
+          "外",
+          "汽",
+          "近",
+          "工"
+        ],
+        "illustrations": [
+          "illustrations/ec3054f832070bbe1e.webp",
+          "illustrations/7ac308a5f279dac91f.webp",
+          "illustrations/6f45c994cf69b1c28e.webp",
+          "illustrations/2cf6f51c2a0ce327fe.webp"
+        ],
+        "unitIds": [
+          "unit3",
+          "unit4",
+          "unit5",
+          "unit6"
+        ]
+      },
+      {
+        "id": "b-5-2",
+        "title": "5月②",
+        "month": 5,
+        "characters": [
+          "公",
+          "高",
+          "自",
+          "春",
+          "数",
+          "星",
+          "線",
+          "地"
+        ],
+        "illustrations": [
+          "illustrations/ec3054f832070bbe1e.webp",
+          "illustrations/6f45c994cf69b1c28e.webp",
+          "illustrations/2cf6f51c2a0ce327fe.webp"
+        ],
+        "unitIds": [
+          "unit3",
+          "unit5",
+          "unit6"
+        ]
+      },
+      {
+        "id": "b-5-3",
+        "title": "5月③",
+        "month": 5,
+        "characters": [
+          "点",
+          "同",
+          "道",
+          "馬",
+          "分",
+          "聞",
+          "方",
+          "話"
+        ],
+        "illustrations": [
+          "illustrations/ec3054f832070bbe1e.webp",
+          "illustrations/6f45c994cf69b1c28e.webp",
+          "illustrations/2cf6f51c2a0ce327fe.webp"
+        ],
+        "unitIds": [
+          "unit3",
+          "unit5",
+          "unit6"
+        ]
+      },
+      {
+        "id": "b-6-1",
+        "title": "6月①",
+        "month": 6,
+        "characters": [
+          "夏",
+          "海",
+          "絵",
+          "間",
+          "兄",
+          "形",
+          "語",
+          "黄",
+          "国"
+        ],
+        "illustrations": [
+          "illustrations/0b2246937bb636d12a.webp",
+          "illustrations/6a51fd6e822d70a92d.webp",
+          "illustrations/f64dbf1ad2bd176965.webp",
+          "illustrations/5fec840d276c7d24ba.webp"
+        ],
+        "unitIds": [
+          "unit7",
+          "unit9",
+          "unit10",
+          "unit11"
+        ]
+      },
+      {
+        "id": "b-6-2",
+        "title": "6月②",
+        "month": 6,
+        "characters": [
+          "作",
+          "算",
+          "姉",
+          "週",
+          "親",
+          "図",
+          "前",
+          "昼"
+        ],
+        "illustrations": [
+          "illustrations/0b2246937bb636d12a.webp",
+          "illustrations/ee7aec10b7b51a3543.webp",
+          "illustrations/6a51fd6e822d70a92d.webp",
+          "illustrations/f64dbf1ad2bd176965.webp"
+        ],
+        "unitIds": [
+          "unit7",
+          "unit8",
+          "unit9",
+          "unit10"
+        ]
+      },
+      {
+        "id": "b-6-3",
+        "title": "6月③",
+        "month": 6,
+        "characters": [
+          "弟",
+          "答",
+          "内",
+          "父",
+          "母",
+          "妹",
+          "万",
+          "夜"
+        ],
+        "illustrations": [
+          "illustrations/6a51fd6e822d70a92d.webp",
+          "illustrations/f64dbf1ad2bd176965.webp"
+        ],
+        "unitIds": [
+          "unit9",
+          "unit10"
+        ]
+      },
+      {
+        "id": "b-7-1",
+        "title": "7月①",
+        "month": 7,
+        "characters": [
+          "楽",
+          "丸",
+          "元",
+          "考",
+          "行",
+          "合",
+          "才"
+        ],
+        "illustrations": [
+          "illustrations/e17f0350d7912f7c37.webp"
+        ],
+        "unitIds": [
+          "unit12"
+        ]
+      },
+      {
+        "id": "b-7-2",
+        "title": "7月②",
+        "month": 7,
+        "characters": [
+          "時",
+          "場",
+          "心",
+          "切",
+          "組",
+          "太"
+        ],
+        "illustrations": [
+          "illustrations/e17f0350d7912f7c37.webp",
+          "illustrations/0ac73e1a187b10fd88.webp"
+        ],
+        "unitIds": [
+          "unit12",
+          "unit13"
+        ]
+      },
+      {
+        "id": "b-9-1",
+        "title": "9月①",
+        "month": 9,
+        "characters": [
+          "岩",
+          "顔",
+          "弓",
+          "牛",
+          "強",
+          "古",
+          "光",
+          "谷"
+        ],
+        "illustrations": [
+          "illustrations/0456c7ac14c644793a.webp",
+          "illustrations/c0dfc1f5f0dd8f2054.webp",
+          "illustrations/d7ae54cac790ca7842.webp"
+        ],
+        "unitIds": [
+          "unit15",
+          "unit16",
+          "unit17"
+        ]
+      },
+      {
+        "id": "b-9-2",
+        "title": "9月②",
+        "month": 9,
+        "characters": [
+          "細",
+          "市",
+          "矢",
+          "紙",
+          "弱",
+          "新",
+          "体",
+          "長"
+        ],
+        "illustrations": [
+          "illustrations/61239de2edc4a95e45.webp",
+          "illustrations/0456c7ac14c644793a.webp",
+          "illustrations/c0dfc1f5f0dd8f2054.webp",
+          "illustrations/d7ae54cac790ca7842.webp"
+        ],
+        "unitIds": [
+          "unit14",
+          "unit15",
+          "unit16",
+          "unit17"
+        ]
+      },
+      {
+        "id": "b-9-3",
+        "title": "9月③",
+        "month": 9,
+        "characters": [
+          "鳥",
+          "電",
+          "頭",
+          "半",
+          "毛",
+          "門",
+          "野"
+        ],
+        "illustrations": [
+          "illustrations/0456c7ac14c644793a.webp",
+          "illustrations/c0dfc1f5f0dd8f2054.webp"
+        ],
+        "unitIds": [
+          "unit15",
+          "unit16"
+        ]
+      },
+      {
+        "id": "b-10-1",
+        "title": "10月①",
+        "month": 10,
+        "characters": [
+          "科",
+          "帰",
+          "魚",
+          "広",
+          "室",
+          "秋",
+          "少",
+          "食"
+        ],
+        "illustrations": [
+          "illustrations/42bf323e0104e044b8.webp",
+          "illustrations/d1d7eb95780f6e1b71.webp",
+          "illustrations/af9c47f84e26a6f3ae.webp"
+        ],
+        "unitIds": [
+          "unit18",
+          "unit19",
+          "unit20"
+        ]
+      },
+      {
+        "id": "b-10-2",
+        "title": "10月②",
+        "month": 10,
+        "characters": [
+          "西",
+          "知",
+          "冬",
+          "東",
+          "南",
+          "北",
+          "理"
+        ],
+        "illustrations": [
+          "illustrations/42bf323e0104e044b8.webp",
+          "illustrations/d1d7eb95780f6e1b71.webp"
+        ],
+        "unitIds": [
+          "unit18",
+          "unit19"
+        ]
+      },
+      {
+        "id": "b-11-1",
+        "title": "11月①",
+        "month": 11,
+        "characters": [
+          "引",
+          "遠",
+          "家",
+          "角",
+          "教",
+          "戸",
+          "後"
+        ],
+        "illustrations": [
+          "illustrations/b90686f026e7afb84b.webp",
+          "illustrations/7d70bc091e5efe63ee.webp"
+        ],
+        "unitIds": [
+          "unit21",
+          "unit22"
+        ]
+      },
+      {
+        "id": "b-11-2",
+        "title": "11月②",
+        "month": 11,
+        "characters": [
+          "交",
+          "首",
+          "多",
+          "茶",
+          "当",
+          "毎"
+        ],
+        "illustrations": [
+          "illustrations/b90686f026e7afb84b.webp",
+          "illustrations/7d70bc091e5efe63ee.webp",
+          "illustrations/63b25fafda65dd45c5.webp"
+        ],
+        "unitIds": [
+          "unit21",
+          "unit22",
+          "unit23"
+        ]
+      },
+      {
+        "id": "b-12-1",
+        "title": "12月",
+        "month": 12,
+        "characters": [
+          "計",
+          "社",
+          "晴",
+          "船",
+          "台",
+          "肉",
+          "売",
+          "歩"
+        ],
+        "illustrations": [
+          "illustrations/8981e7e1d8cb03e118.webp",
+          "illustrations/018017a45d835b16c2.webp"
+        ],
+        "unitIds": [
+          "unit24",
+          "unit25"
+        ]
+      },
+      {
+        "id": "b-1-1",
+        "title": "1月①",
+        "month": 1,
+        "characters": [
+          "歌",
+          "京",
+          "原",
+          "止",
+          "寺",
+          "雪",
+          "池"
+        ],
+        "illustrations": [
+          "illustrations/d402ca06757e2cd5ba.webp",
+          "illustrations/6e6193e09648f1ccf6.webp"
+        ],
+        "unitIds": [
+          "unit26",
+          "unit27"
+        ]
+      },
+      {
+        "id": "b-1-2",
+        "title": "1月②",
+        "month": 1,
+        "characters": [
+          "店",
+          "買",
+          "麦",
+          "風",
+          "米",
+          "来",
+          "里"
+        ],
+        "illustrations": [
+          "illustrations/d402ca06757e2cd5ba.webp"
+        ],
+        "unitIds": [
+          "unit26"
+        ]
+      },
+      {
+        "id": "b-2-1",
+        "title": "2月",
+        "month": 2,
+        "characters": [
+          "雲",
+          "走",
+          "直",
+          "刀",
+          "番",
+          "明",
+          "鳴",
+          "用"
+        ],
+        "illustrations": [
+          "illustrations/dc29457f55ce3b9764.webp",
+          "illustrations/fbcf14f6a324bb61b5.webp",
+          "illustrations/d87e9fbd7585709eb7.webp",
+          "illustrations/952d0ff88e9626205d.webp"
+        ],
+        "unitIds": [
+          "unit28",
+          "unit29",
+          "unit30",
+          "unit31"
+        ]
+      },
+      {
+        "id": "b-3-1",
+        "title": "3月",
+        "month": 3,
+        "characters": [
+          "午",
+          "黒"
+        ],
+        "illustrations": [
+          "illustrations/1e918f872b2d813d30.webp"
+        ],
+        "unitIds": [
+          "unit32"
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "id": "part-1",
+        "title": "木・きへん",
+        "illustrations": [
+          "B001-0.webp"
+        ],
+        "characters": [
+          "楽",
+          "東",
+          "来"
+        ]
+      },
+      {
+        "id": "part-2",
+        "title": "口・くち",
+        "illustrations": [
+          "B005-0.webp"
+        ],
+        "characters": [
+          "回",
+          "兄",
+          "古",
+          "合",
+          "台",
+          "同"
+        ]
+      },
+      {
+        "id": "part-3",
+        "title": "人・にんべん",
+        "illustrations": [
+          "B002-0.webp"
+        ],
+        "characters": [
+          "何",
+          "作",
+          "体"
+        ]
+      },
+      {
+        "id": "part-4",
+        "title": "日・ひ",
+        "illustrations": [
+          "B010-0.webp"
+        ],
+        "characters": [
+          "時",
+          "春",
+          "星",
+          "晴",
+          "昼",
+          "明",
+          "曜"
+        ]
+      },
+      {
+        "id": "part-5",
+        "title": "水・さんずい",
+        "illustrations": [
+          "sanzui.webp"
+        ],
+        "characters": [
+          "海",
+          "活",
+          "汽",
+          "池"
+        ]
+      },
+      {
+        "id": "part-6",
+        "title": "言・ごんべん",
+        "illustrations": [
+          "B004-0.webp"
+        ],
+        "characters": [
+          "記",
+          "計",
+          "語",
+          "読",
+          "話"
+        ]
+      },
+      {
+        "id": "part-7",
+        "title": "糸・いとへん",
+        "illustrations": [
+          "B006-0.webp"
+        ],
+        "characters": [
+          "細",
+          "紙",
+          "線",
+          "組"
+        ]
+      },
+      {
+        "id": "part-8",
+        "title": "辶・しんにょう",
+        "illustrations": [
+          "B008-0.webp"
+        ],
+        "characters": [
+          "遠",
+          "近",
+          "週",
+          "通",
+          "道"
+        ]
+      },
+      {
+        "id": "part-9",
+        "title": "宀・うかんむり",
+        "illustrations": [
+          "B007-0.webp"
+        ],
+        "characters": [
+          "家",
+          "室"
+        ]
+      },
+      {
+        "id": "part-10",
+        "title": "心・こころ",
+        "illustrations": [
+          "B013-0.webp"
+        ],
+        "characters": [
+          "思"
+        ]
+      },
+      {
+        "id": "part-11",
+        "title": "女・おんなへん",
+        "illustrations": [
+          "B028-0.webp"
+        ],
+        "characters": [
+          "姉",
+          "妹"
+        ]
+      },
+      {
+        "id": "part-12",
+        "title": "門・もんがまえ",
+        "illustrations": [
+          "B044-0.webp"
+        ],
+        "characters": [
+          "間",
+          "聞"
+        ]
+      },
+      {
+        "id": "part-13",
+        "title": "竹・たけかんむり",
+        "illustrations": [
+          "B016-1.webp"
+        ],
+        "characters": [
+          "算",
+          "答"
+        ]
+      },
+      {
+        "id": "part-14",
+        "title": "雨・あめかんむり",
+        "illustrations": [
+          "B050-0.webp"
+        ],
+        "characters": [
+          "雲",
+          "雪",
+          "電"
+        ]
+      },
+      {
+        "id": "part-15",
+        "title": "鳥・とり",
+        "illustrations": [
+          "bird-radical.webp"
+        ],
+        "characters": [
+          "鳥",
+          "鳴"
+        ]
+      },
+      {
+        "id": "part-16",
+        "title": "刀・かたな",
+        "illustrations": [
+          "katana-radical.webp"
+        ],
+        "characters": [
+          "切",
+          "前",
+          "刀"
+        ]
+      }
+    ]
+  },
+  "samplePool": [
+    "引",
+    "回",
+    "顔",
+    "形",
+    "公",
+    "黒",
+    "寺",
+    "少",
+    "星",
+    "台",
+    "弟",
+    "道",
+    "風",
+    "明",
+    "話"
+  ]
+}
